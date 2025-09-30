@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Data files - DON'T commit CSV/Excel outputs
+*.csv
+*.xlsx
+!test_*.csv
+!demo_*.csv
+
+# JSON data files - DON'T commit results
+*.json
+!package*.json
+!requirements*.json
+!api_settings.json
+
+# Images & Screenshots
+*.png
+*.jpg
+*.jpeg
+!logo.png
+
+# Logs
+logs/
+*.log
+
+# Outputs & Temp
+outputs/
+temp/
+raw/
+backup/
+
+# Chrome & Selenium
+.amazon_scraper_profile/
+*.crx
+
+# Environment & Secrets
+.env
+.env.local
+*.key
+*_key.txt
+credentials.json
+config.py
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Documentation drafts
+*_draft.md
+*_OLD.md
+*_backup*.md
+
+# Scripts that are system-specific
+quick_start_*.sh
+setup_*.sh
+run_*.sh
+
+# Keep these important files
+!requirements.txt
+!.gitignore
+!README*.md
+!LICENSE

@@ -1,0 +1,27 @@
+# Flask & Web
+flask==3.0.0
+flask-socketio==5.3.5
+python-socketio==5.10.0
+eventlet==0.33.3
+
+# Data Processing
+pandas==2.1.4
+openpyxl==3.1.2
+numpy==1.26.2
+
+# Web Scraping
+selenium==4.16.0
+undetected-chromedriver==3.5.4
+beautifulsoup4==4.12.2
+requests==2.31.0
+
+# AI & Machine Learning
+google-generativeai==0.3.2
+
+# Image Processing & OCR
+Pillow==10.1.0
+pytesseract==0.3.10
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
